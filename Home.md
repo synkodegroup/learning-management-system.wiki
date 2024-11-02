@@ -47,7 +47,7 @@ This endpoint is used to create a new course with basic information, including t
   "duration_unit": "Day"
 }
 
-#### Example Response Body
+### Example Response Body
 {
   "success": true,
   "message": "Course created successfully",
