@@ -46,8 +46,10 @@ This endpoint is used to create a new course with basic information, including t
   "duration": 30,
   "duration_unit": "Day"
 }
+```
 
 ### Example Response Body
+```json
 {
   "success": true,
   "message": "Course created successfully",
@@ -65,4 +67,4 @@ This endpoint is used to create a new course with basic information, including t
     "duration_unit": "Day"
   }
 }
-
+```
